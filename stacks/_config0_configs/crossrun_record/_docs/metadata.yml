@@ -1,0 +1,12 @@
+desc: config0-input-vars cross-run proof — producer; records a run_output value tagged with its run_id
+release: 0.1.0
+author: Gary Leong <gary@config0.com>
+license: GPL-3.0
+categories:
+   - builtin
+   - test
+tags:
+   - builtin
+   - crossrun
+   - run_output
+   - producer
